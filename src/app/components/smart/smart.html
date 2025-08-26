@@ -1,0 +1,27 @@
+<h2>Gestión de reservas</h2>
+
+<div class="dumbs-resumen-container">
+  <app-dumb1 [habitaciones]="habitacionesFiltradas" 
+             (filtroChange)="actualizarFiltro($event)">
+  </app-dumb1>
+
+  <app-dumb2 [calificacion]="calificacion" 
+             (calificacionChange)="actualizarCalificacion($event)">
+  </app-dumb2>
+
+  <app-dumb3 [fechaSeleccionada]="fecha" 
+             (fechaChange)="actualizarFecha($event)">
+  </app-dumb3>
+
+  <div class="resumen">
+    <div class="resumen-info">
+      <h3>Resumen de selección:</h3>
+      <p>Habitación: {{ filtro }}</p>
+      <p>Calificación: {{ calificacion }} estrellas</p>
+      <p>Fecha de reserva: {{ fecha | date:'fullDate' }}</p>
+    </div>
+    <div class="resumen-imagen">
+      <img src="https://i.pinimg.com/736x/a5/6d/05/a56d059f5869302e0c466ac696f6b256.jpg" alt="Habitación" />
+    </div>
+  </div>
+</div>

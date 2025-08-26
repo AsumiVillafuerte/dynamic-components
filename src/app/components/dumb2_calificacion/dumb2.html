@@ -1,0 +1,11 @@
+<div class="calificacion-habitacion">
+  <h3>Calificación de estrellas</h3>
+  <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQV9RI3QvgVAmwjcM8JX01axxQs1zG9maQGaA&s" alt="Habitación" />
+  
+  <div class="estrellas">
+    <span *ngFor="let estrella of [1,2,3,4,5]" 
+          (click)="setCalificacion(estrella)">
+      <i [class.filled]="estrella <= calificacion">★</i>
+    </span>
+  </div>
+</div>

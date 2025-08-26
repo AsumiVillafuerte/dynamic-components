@@ -1,0 +1,52 @@
+.calendario-habitacion {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 500px;
+  margin-bottom: 20px;
+  margin-right: 20px; 
+
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.calendario-habitacion img {
+  width: 150px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  flex-shrink: 0;
+}
+
+.calendario-contenido {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.calendario-contenido h3 {
+  margin-bottom: 10px;
+  color: #007bff;
+  font-size: 18px;
+}
+
+.calendario-contenido input[type="date"] {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  width: 100%;
+  max-width: 250px;
+  box-sizing: border-box;
+}
+
+.calendario-contenido p {
+  margin-top: 10px;
+  font-weight: 500;
+  color: #333;
+  word-break: break-word;
+}

@@ -1,0 +1,59 @@
+:host {
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  font-family: 'Arial', sans-serif;
+  padding: 50px;
+  background-color: #eef2f7;
+  min-height: 100vh;
+}
+
+h2 {
+  color: #007bff;
+  margin-bottom: 50px;
+  font-size: 58px;
+}
+
+h3 {
+  color: #007bff;
+  margin-bottom: 15px;
+}
+
+
+.dumbs-resumen-container {
+  display: flex;
+  gap: 50px;
+  flex-wrap: nowrap; 
+  justify-content: flex-start;
+  align-items: flex-start;
+  overflow-x: auto; 
+}
+
+
+app-dumb1, app-dumb2, app-dumb3, .resumen {
+  flex: 0 0 250px;
+}
+
+
+.resumen {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+   margin-left: 40px;
+}
+
+.resumen-info {
+  text-align: left;
+}
+
+.resumen-imagen img {
+  width: 150px;
+  height: 120px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-top: 10px;
+}

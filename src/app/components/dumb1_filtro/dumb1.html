@@ -1,0 +1,11 @@
+<div class="filtro-habitaciones">
+  <h3>Filtrado de habitaciones</h3>
+  <input type="text" [(ngModel)]="filtro" placeholder="Buscar habitación..." />
+  <button (click)="aplicarFiltro()">Filtrar</button>
+
+  <ul>
+    <li *ngFor="let hab of habitaciones">
+      {{ hab.nombre }} - {{ hab.tipo }}
+    </li>
+  </ul>
+</div>

@@ -1,0 +1,9 @@
+<div class="calendario-habitacion">
+  <img src="https://media.istockphoto.com/id/1257347016/es/vector/reserva-en-l%C3%ADnea-del-hotel-a-trav%C3%A9s-de-la-aplicaci%C3%B3n-de-tel%C3%A9fono-m%C3%B3vil-o-persona-reserva.jpg?s=170667a&w=0&k=20&c=FHyVkK1VcTGQtqHs51JJcoRWpnRsLdosS-qTASo8T-4=" alt="Habitación" />
+  
+  <div class="calendario-contenido">
+    <h3>Calendario de reservas</h3>
+    <input type="date" (change)="seleccionarFecha($event)" />
+    <p *ngIf="fechaSeleccionada">Fecha seleccionada: {{ fechaSeleccionada | date:'fullDate' }}</p>
+  </div>
+</div>
